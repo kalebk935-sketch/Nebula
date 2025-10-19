@@ -1,0 +1,84 @@
+body{
+    background-color: #747c12;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 10px;
+
+}
+h1{
+    text-align: center;
+    background-color: white;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+}
+p1{
+    text-align: center;
+    color: white;
+    padding: 20px 107px;
+    font-family:fantasy;
+    font-size: 15px;
+}
+p2{
+    color: white;
+    text-align: center;
+    padding: 20px 151px;
+    font-family: fantasy;
+    font-size: 15px;
+}
+p3{
+    color: white;
+    text-align: center;
+    padding: 20px 469px;
+    font-family: fantasy;
+    font-size: 15px;
+}
+p4{
+    color:white;
+    text-align: center;
+    padding: 20px 380px;
+    font-family: fantasy;
+    font-size: 25px;
+}
+.gallery{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex-wrap: wrap
+
+}
+.image{
+    text-align: center;
+    flex: 0 0 150px;
+    
+}
+.image img{
+    width: 308px;
+    height: 476px;
+    object-fit: cover;
+    border-radius: 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0,2);
+    display: block;
+    margin: auto;
+}
+.image p{
+    margin: 5px 0 0;
+    font-weight: bold;
+    
+    
+}
+button{
+    background-color: white;
+    color: black;
+    cursor:pointer;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+}
+button:hover{
+    background-color: dimgrey;
+    
+}
